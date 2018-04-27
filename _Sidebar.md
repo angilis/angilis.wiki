@@ -2,9 +2,24 @@
 
 * 内圣部
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+        * [端装](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [悦色](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [和颜](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [完形](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [益生](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [极意](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [圆觉](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [云想](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [神会](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [天裁](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * 外王部
     * [利己](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+        * [安身](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [立命](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [齐物](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [同人](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+        * [具现](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [安人](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * 中观部
     * [格物](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)

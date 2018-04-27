@@ -30,11 +30,6 @@
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
-
-## Information
-
-* [Change Log]
-
 作者：chenxf
 链接：
 来源：

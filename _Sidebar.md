@@ -12,25 +12,24 @@
 
 ## 集藏
 
-* 叙事部(https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [叙事部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* 议论部(http://onevcat.github.io/Kingfisher/)
+* [议论部](http://onevcat.github.io/Kingfisher/)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* 抒情部(http://onevcat.github.io/Kingfisher/)
+* [抒情部](http://onevcat.github.io/Kingfisher/)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* 说明部(http://onevcat.github.io/Kingfisher/)
+* [说明部](http://onevcat.github.io/Kingfisher/)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 ## 别藏
+* [特辑部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+    * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
 ## Information
 

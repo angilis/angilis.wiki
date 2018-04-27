@@ -1,7 +1,7 @@
 ## 正藏
 
 * 内圣部
-    * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [修身](https://github.com/angilis/angilis/wiki/xiusheng)
         * [端装](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [悦色](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [和颜](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)

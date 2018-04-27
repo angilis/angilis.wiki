@@ -19,6 +19,8 @@
 
 ### <a name="4">完形</a>
 
+By default, a page's title will be its file path, relative to repository root (or page file dir), without extension (e.g. /mordor/Sauron).
+
 * 活络
   * 拉伸
 * 减脂

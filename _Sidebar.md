@@ -1,12 +1,12 @@
 ## 正藏
 
-* 内圣部(https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [内圣部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* 外王部(http://onevcat.github.io/Kingfisher/)
+* [外王部](http://onevcat.github.io/Kingfisher/)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* 中观部(http://onevcat.github.io/Kingfisher/)
+* [中观部](http://onevcat.github.io/Kingfisher/)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 

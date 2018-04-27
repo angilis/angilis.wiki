@@ -49,8 +49,8 @@
 
 ## 别藏
 * [特辑部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [新传考研读书课书单](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [新传考研书单](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 作者：chenxf
 链接：

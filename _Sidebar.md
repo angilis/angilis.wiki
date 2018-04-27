@@ -29,7 +29,7 @@
 
 * [叙事部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [虚构](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-        * [小说](https://github.com/onevcat/Kingfisher/wiki/小说)
+        * [小说](https://github.com/angilis/angilis/wiki/小说)
         * [漫画](https://github.com/onevcat/Kingfisher/wiki/)
         * [动画](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [电影](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)

@@ -7,6 +7,7 @@ Welcome to the angilis wiki!
 
 [知乎](https://www.zhihu.com/)
 [喜马拉雅]()
+[新浪微博]()
 
 [传送门](http://chuansong.me/)
 [爱微帮](http://www.aiweibang.com/)

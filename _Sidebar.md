@@ -1,12 +1,12 @@
 ## 正藏
 
-* [内圣部]
+* 内圣部
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [外王部]
+* 外王部
     * [利己](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [安人](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [中观部]
+* 中观部
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 

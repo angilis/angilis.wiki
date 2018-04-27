@@ -49,7 +49,7 @@
 
 ## 别藏
 * [特辑部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [新传考研读书课书单]()
+    * [新传考研读书课书单](https://github.com/angilis/angilis/wiki/新传考研读书课书单)
     * [新传考研书单](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 作者：chenxf

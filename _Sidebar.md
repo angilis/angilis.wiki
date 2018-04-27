@@ -7,14 +7,20 @@
     * [利己](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [安人](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * 中观部
-    * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [格物](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [致知](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 ## 集藏
 
 * [叙事部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [小说](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [漫画](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [动画](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [电影](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [剧集](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [漫画](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [记录](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+    * [史传](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [议论部](http://onevcat.github.io/Kingfisher/)
     * [修身](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [养心](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)

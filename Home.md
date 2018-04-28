@@ -47,7 +47,12 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 秋叶原直播[Cerevo live camera]（https://www.youtube.com/watch?v=x5gh2fWOGrs）
 涉谷直播[公園通り渋谷](https://www.youtube.com/channel/UC1LK8PM_k4Fak8v4PBtcQIQ)
 
-中国美食[The Food Ranger](https://www.youtube.com/channel/UCiAq_SU0ED1C6vWFMnw8Ekg)
+中国生活
+[serpentza](https://www.youtube.com/user/serpentza)
+[laowhy86](https://www.youtube.com/user/laowhy86)
+
+中国美食
+[The Food Ranger](https://www.youtube.com/channel/UCiAq_SU0ED1C6vWFMnw8Ekg)
 
 跨文化交流[Hithere街访](https://www.youtube.com/channel/UCmLHM22YeLJjVg_0K8cAdFA)
 

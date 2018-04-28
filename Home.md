@@ -9,7 +9,8 @@ Welcome to the angilis wiki!
 [喜马拉雅]()
 [新浪微博]()
 
-[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:首页)
+[维基百科](https://www.wikipedia.org/)
+[中文维基](https://zh.wikipedia.org/wiki/Wikipedia:首页)
 [Wikipedia](https://en.wikipedia.org/wiki/Main_Page/)
 [ウィキペディアへようこそ](https://ja.wikipedia.org/wiki/メインページ)
 

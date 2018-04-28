@@ -88,6 +88,7 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 [Yuuuma TV](https://www.youtube.com/channel/UCESmkqVGJb5CieOnSK3AXRA)40万
 台湾人在日本[MaoMao TV](https://www.youtube.com/channel/UCflli65jykYa6D0AU8JSuGA)50万+
 加日混血小姑娘[Life Where I'm From](https://www.youtube.com/channel/UCqwxJts-6yF33rupyF_DCsA)50万+
+[Abroad in Japan](https://www.youtube.com/channel/UCHL9bfHTxCMi-7vfxQ-AYtg)
 
 日韩生活
 [kimdao](https://www.youtube.com/user/kimdao)

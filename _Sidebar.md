@@ -53,7 +53,7 @@
 * [特辑部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [新传考研读书课书单](https://github.com/angilis/angilis/wiki/新传考研读书课书单)
     * [新传考研书单](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [外语学习资源](https://github.com/onevcat/Kingfisher/wiki/外语学习资源)
+    * [外语学习资源](https://github.com/angilis/angilis/wiki/外语学习资源)
 
 作者：chenxf
 链接：

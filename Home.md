@@ -75,6 +75,9 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 秋叶原直播[Cerevo live camera]（https://www.youtube.com/watch?v=x5gh2fWOGrs）
 涉谷直播[公園通り渋谷](https://www.youtube.com/channel/UC1LK8PM_k4Fak8v4PBtcQIQ)
 
+[跟动漫学新标日词汇]（https://www.youtube.com/channel/UCik2q86SdcnU3TDIPLkxRlg/feed）
+[明王道日语](https://space.bilibili.com/6231285/#/)
+
 中国生活
 [serpentza](https://www.youtube.com/user/serpentza)
 [laowhy86](https://www.youtube.com/user/laowhy86)
